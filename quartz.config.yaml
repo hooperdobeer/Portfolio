@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: hooperdobeer.github.io/Portfolio
+  baseUrl: hooperdobeer.github.io/Portfolio/
   ignorePatterns:
     - private
     - templates
