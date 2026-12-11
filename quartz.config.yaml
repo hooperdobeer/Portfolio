@@ -17,8 +17,8 @@ configuration:
     cdnCaching: true
     typography:
       header: Pixelify Sans
-      body: IBM Plex Mono
-      code: IBM Plex Mono
+      body: Space Mono
+      code: JetBrains Mono
     colors:
       lightMode:
         light: "#101a13"          # dark forest background (like your launcher)
