@@ -8,11 +8,11 @@ Raw e-commerce transaction data was spread across separate order and timestamp f
 - **Data Modeling & Relationships:** Built a data model connecting `sales` and `timestamp` on `order_item_id` and hid redundant key columns to keep the field list clean.
 - **Dashboard Design & Visualization (Power BI):** Created an interactive monthly KPI & operational dashboard featuring a daily order trend line chart, a 100% stacked bar chart for daily SLA achievement (`TRUE` vs. `FALSE`), a 24-hour (`order_hour`, `0–23`) peak-hour analysis, and a multi-row card for courier and logistics performance.
 
-![[public/files/power_query_gui.png]]
+![[power_query_gui.png]]
 # Tools
 
 Power BI Desktop · Excel
 # Result
 Converted raw `sales` and `timestamp` exports into an interactive monthly KPI & operational dashboard for data-driven tracking of order volume, peak operational hours, logistics couriers, and SLA target achievement.
 
-![[public/files/example_kpi_report.pdf]]
+![[example_kpi_report.pdf]]

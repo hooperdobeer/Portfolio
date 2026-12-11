@@ -6,8 +6,6 @@ _Based in Sleman, Yogyakarta, Indonesia  (GMT+7)· Open to remote and on-site ro
 # Resume
 - [View Resume (English)](https://docs.google.com/document/d/1XeZ6dX5IxTHJZSuAmIAjZe37C1fVmKg76CZO__7rikY/edit?usp=sharing)
 - [Lihat CV (Bahasa Indonesia)](https://docs.google.com/document/d/1YOrODIjNtffxTrFOn85cSIHoxTdzZ58dmN90dyqEDco/edit?usp=sharing)
-
-
 # Save My Contact
 
-![[content/files/Contacts & Resume/profile_qr.png|240]]
+![[profile_qr.png|215]]

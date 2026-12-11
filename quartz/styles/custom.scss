@@ -16,3 +16,8 @@
 .section-ul .section {
   grid-template-columns: 1fr auto;
 }
+
+// Hide tags in folder listings (Projects page)
+.section-ul .section ul.tags {
+  display: none !important;
+}

@@ -1,7 +1,7 @@
 ---
 title: Adhi M. Purnomo
 ---
-![[content/files/Contacts & Resume/profile.png|115]]Hi, I'm **Adhi** — an Informatics graduate (S.Kom, Universitas Islam Indonesia) with 5+ years in inventory control and warehouse administration. I use **Python, and spreadsheets** to turn messy operational data into clean, reliable reports.
+![[profile.png|115]]Hi, I'm **Adhi** — an Informatics graduate (S.Kom, Universitas Islam Indonesia) with 5+ years in inventory control and warehouse administration. I use **Python, and spreadsheets** to turn messy operational data into clean, reliable reports.
 
 I'm looking for **data, inventory-analysis and operations-admin roles** where I can combine hands-on warehouse knowledge with automation and data skills.
 ## What I do
