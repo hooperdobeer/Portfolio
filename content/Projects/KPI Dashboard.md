@@ -15,4 +15,4 @@ Power BI Desktop · Excel
 # Result
 Converted raw `sales` and `timestamp` exports into an interactive monthly KPI & operational dashboard for data-driven tracking of order volume, peak operational hours, logistics couriers, and SLA target achievement.
 
-![[example_kpi_report.pdf]]
+![[example_kpi_report.png]]
