@@ -16,30 +16,30 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      header: Pixelify Sans
+      body: IBM Plex Mono
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#eef5ea"          # pale mint paper background
+        lightgray: "#d5e3cf"
+        gray: "#8aa384"
+        darkgray: "#2a3a2c"       # body text
+        dark: "#142017"           # headings
+        secondary: "#2f7a35"      # links
+        tertiary: "#4fa356"       # hover
+        highlight: "rgba(47, 122, 53, 0.10)"
+        textHighlight: "#8fd48a66"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#101a13"          # dark forest background (like your launcher)
+        lightgray: "#1d2b20"
+        gray: "#4f6b52"
+        darkgray: "#cfe3c8"       # soft mint-white body text
+        dark: "#e4f2de"           # headings
+        secondary: "#8fd48a"      # mint green links (like the clock)
+        tertiary: "#b8f0a8"       # brighter hover
+        highlight: "rgba(143, 212, 138, 0.12)"
+        textHighlight: "#8fd48a44"
   links:
     markdownLinkResolution: shortest
   contentIndex:
@@ -107,7 +107,7 @@ plugins:
     enabled: false
     order: 92
   - source: "@quartz-themes/core"
-    enabled: true
+    enabled: false
     options:
       theme: default
       mode: both

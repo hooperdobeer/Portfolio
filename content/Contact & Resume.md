@@ -8,4 +8,4 @@ _Based in Sleman, Yogyakarta, Indonesia (GMT+7)· Open to remote and on-site rol
 - [Lihat CV (Bahasa Indonesia)](https://docs.google.com/document/d/1YOrODIjNtffxTrFOn85cSIHoxTdzZ58dmN90dyqEDco/export?format=pdf)
 # Save My Contact
 
-![[profile_qr.png|215]]
+![[profile_qr.png|250]]

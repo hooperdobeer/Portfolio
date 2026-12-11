@@ -21,3 +21,34 @@
 .section-ul .section ul.tags {
   display: none !important;
 }
+
+// Launcher-style section headings: [-] ------ PROBLEM
+article h1 {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 1rem;
+  color: var(--secondary);
+}
+
+article h1::before {
+  content: "[-] ------ ";
+  opacity: 0.8;
+}
+
+article h2 {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 1rem;
+  color: var(--secondary);
+}
+
+article h2::before {
+  content: "[-] ------ ";
+  opacity: 0.8;
+}
+
+// Mint text selection
+::selection {
+  background: var(--secondary);
+  color: var(--light);
+}
