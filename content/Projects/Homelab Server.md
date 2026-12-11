@@ -1,4 +1,3 @@
-## Self-Hosted Home Server 
 tags: #linux #proxmox #docker #networking
 
 ## Problem
@@ -21,6 +20,6 @@ Proxmox · Debian · Docker · Pi-hole · Nginx Proxy Manager · Tailscale · Up
 
 ## Result
 
-A stable home server running [N] services 24/7. Skills I practiced here — virtualization, DNS, networking, troubleshooting — transfer directly to IT support and systems administration work.
+A stable home server running services 24/7. Skills I practiced here — virtualization, DNS, networking, troubleshooting — transfer directly to IT support and systems administration work.
 
-<!-- Add a screenshot of your Proxmox or Uptime Kuma dashboard. Blur IP addresses first. -->
+

@@ -1,3 +1,18 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+
+// Hide date + reading time under page titles
+.content-meta {
+  display: none;
+}
+
+// Hide dates in folder listings (Projects page)
+.section-ul .section .meta {
+  display: none;
+}
+
+// Close the empty column the hidden dates leave behind
+.section-ul .section {
+  grid-template-columns: 1fr auto;
+}

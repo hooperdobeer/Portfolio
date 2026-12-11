@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: hooperdobeer.github.io/Portfolio/
+  baseUrl: hooperdobeer.github.io/portfolio/
   ignorePatterns:
     - private
     - templates
@@ -159,7 +159,7 @@ plugins:
       position: left
       priority: 50
   - source: "@quartz-community/graph"
-    enabled: true
+    enabled: false
     layout:
       position: right
       priority: 10
@@ -172,7 +172,7 @@ plugins:
       groupOptions:
         grow: true
   - source: "@quartz-community/backlinks"
-    enabled: true
+    enabled: false
     layout:
       position: right
       priority: 50
@@ -225,9 +225,9 @@ plugins:
   - source: "@quartz-community/footer"
     enabled: true
     options:
-      links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
+      links: {}
+        #GitHub: https://github.com/jackyzha0/quartz
+        #Discord Community: https://discord.gg/cRFFHYye7t
     layout:
       position: footer
       priority: 50
